@@ -18,7 +18,7 @@ dns:
     fake-ip-filter: ['*.lan', '*.local', '*.localhost', '*.test', localhost.ptlogin2.qq.com, '+.stun.*.*', '+.stun.*.*.*', '+.stun.*.*.*.*', lens.l.google.com, '*.srv.nintendo.net', +.stun.playstation.net, 'xbox.*.*.microsoft.com', '*.*.xboxlive.com', +.msftncsi.com, +.msftconnecttest.com]
 proxies:
     - { name: '剩余流量：19.77 GB', type: anytls, server: old1.myzxdy.top, port: 40200, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
-    - { name: '距离下次重置剩余：6 天', type: anytls, server: old1.myzxdy.top, port: 40200, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: '距离下次重置剩余：5 天', type: anytls, server: old1.myzxdy.top, port: 40200, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
     - { name: 套餐到期：2027-03-31, type: anytls, server: old1.myzxdy.top, port: 40200, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
     - { name: '永久官网:666.boostqz.com', type: anytls, server: old1.myzxdy.top, port: 40200, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
     - { name: 香港1, type: anytls, server: old1.myzxdy.top, port: 40201, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
@@ -63,9 +63,9 @@ proxies:
     - { name: 阿根廷-5倍率, type: anytls, server: old2.myzxdy.top, port: 40254, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
     - { name: 澳洲-3倍率, type: anytls, server: old2.myzxdy.top, port: 40255, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
 proxy-groups:
-    - { name: BoostNet, type: select, proxies: [自动选择, 故障转移, DIRECT, '剩余流量：19.77 GB', '距离下次重置剩余：6 天', 套餐到期：2027-03-31, '永久官网:666.boostqz.com', 香港1, 香港2, 香港3, 香港4, 香港5, 香港6, 香港7, 香港8, 日本1, 日本2, 日本3, 日本4, 日本5, 日本6, 日本7, 日本8, 台湾1, 台湾2, 台湾3, 台湾4, 新加坡1, 新加坡2, 新加坡3, 新加坡4, 新加坡5, 新加坡6, 新加坡7, 新加坡8, 美国1, 美国2, 美国3, 美国4, 香港9, 香港10, 香港11, 香港12, 英国-3倍率, 马来西亚-3倍率, 土耳其-5倍率, 阿根廷-5倍率, 澳洲-3倍率] }
-    - { name: 自动选择, type: url-test, proxies: ['剩余流量：19.77 GB', '距离下次重置剩余：6 天', 套餐到期：2027-03-31, '永久官网:666.boostqz.com', 香港1, 香港2, 香港3, 香港4, 香港5, 香港6, 香港7, 香港8, 日本1, 日本2, 日本3, 日本4, 日本5, 日本6, 日本7, 日本8, 台湾1, 台湾2, 台湾3, 台湾4, 新加坡1, 新加坡2, 新加坡3, 新加坡4, 新加坡5, 新加坡6, 新加坡7, 新加坡8, 美国1, 美国2, 美国3, 美国4, 香港9, 香港10, 香港11, 香港12, 英国-3倍率, 马来西亚-3倍率, 土耳其-5倍率, 阿根廷-5倍率, 澳洲-3倍率], url: 'http://www.gstatic.com/generate_204', interval: 300, tolerance: 50 }
-    - { name: 故障转移, type: fallback, proxies: ['剩余流量：19.77 GB', '距离下次重置剩余：6 天', 套餐到期：2027-03-31, '永久官网:666.boostqz.com', 香港1, 香港2, 香港3, 香港4, 香港5, 香港6, 香港7, 香港8, 日本1, 日本2, 日本3, 日本4, 日本5, 日本6, 日本7, 日本8, 台湾1, 台湾2, 台湾3, 台湾4, 新加坡1, 新加坡2, 新加坡3, 新加坡4, 新加坡5, 新加坡6, 新加坡7, 新加坡8, 美国1, 美国2, 美国3, 美国4, 香港9, 香港10, 香港11, 香港12, 英国-3倍率, 马来西亚-3倍率, 土耳其-5倍率, 阿根廷-5倍率, 澳洲-3倍率], url: 'http://www.gstatic.com/generate_204', interval: 300 }
+    - { name: BoostNet, type: select, proxies: [自动选择, 故障转移, DIRECT, '剩余流量：19.77 GB', '距离下次重置剩余：5 天', 套餐到期：2027-03-31, '永久官网:666.boostqz.com', 香港1, 香港2, 香港3, 香港4, 香港5, 香港6, 香港7, 香港8, 日本1, 日本2, 日本3, 日本4, 日本5, 日本6, 日本7, 日本8, 台湾1, 台湾2, 台湾3, 台湾4, 新加坡1, 新加坡2, 新加坡3, 新加坡4, 新加坡5, 新加坡6, 新加坡7, 新加坡8, 美国1, 美国2, 美国3, 美国4, 香港9, 香港10, 香港11, 香港12, 英国-3倍率, 马来西亚-3倍率, 土耳其-5倍率, 阿根廷-5倍率, 澳洲-3倍率] }
+    - { name: 自动选择, type: url-test, proxies: ['剩余流量：19.77 GB', '距离下次重置剩余：5 天', 套餐到期：2027-03-31, '永久官网:666.boostqz.com', 香港1, 香港2, 香港3, 香港4, 香港5, 香港6, 香港7, 香港8, 日本1, 日本2, 日本3, 日本4, 日本5, 日本6, 日本7, 日本8, 台湾1, 台湾2, 台湾3, 台湾4, 新加坡1, 新加坡2, 新加坡3, 新加坡4, 新加坡5, 新加坡6, 新加坡7, 新加坡8, 美国1, 美国2, 美国3, 美国4, 香港9, 香港10, 香港11, 香港12, 英国-3倍率, 马来西亚-3倍率, 土耳其-5倍率, 阿根廷-5倍率, 澳洲-3倍率], url: 'http://www.gstatic.com/generate_204', interval: 300, tolerance: 50 }
+    - { name: 故障转移, type: fallback, proxies: ['剩余流量：19.77 GB', '距离下次重置剩余：5 天', 套餐到期：2027-03-31, '永久官网:666.boostqz.com', 香港1, 香港2, 香港3, 香港4, 香港5, 香港6, 香港7, 香港8, 日本1, 日本2, 日本3, 日本4, 日本5, 日本6, 日本7, 日本8, 台湾1, 台湾2, 台湾3, 台湾4, 新加坡1, 新加坡2, 新加坡3, 新加坡4, 新加坡5, 新加坡6, 新加坡7, 新加坡8, 美国1, 美国2, 美国3, 美国4, 香港9, 香港10, 香港11, 香港12, 英国-3倍率, 马来西亚-3倍率, 土耳其-5倍率, 阿根廷-5倍率, 澳洲-3倍率], url: 'http://www.gstatic.com/generate_204', interval: 300 }
 rules:
     - 'DOMAIN,sub.boost1.shop,DIRECT'
     - 'DOMAIN-SUFFIX,services.googleapis.cn,BoostNet'
