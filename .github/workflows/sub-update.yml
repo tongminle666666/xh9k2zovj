@@ -1,0 +1,62 @@
+# 放到你的仓库：.github/workflows/sub-update.yml
+# 作用：GitHub Actions 每 6 小时带白名单 UA 去拉机场订阅，自动提交回仓库。
+# 用法：仓库 Settings → Secrets and variables → Actions → New repository secret
+#       名字 SUB_URL，值 = 你的机场订阅链接（不要写进 yaml 明文）
+
+name: update-sub
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"      # 每 6 小时（UTC）
+  workflow_dispatch:            # 也支持手动点运行
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 拉取订阅（伪造白名单 UA）
+        env:
+          SUB_URL: ${{ secrets.SUB_URL }}
+        run: |
+          set -e
+          UA="FlClash/0.8.60"
+          mkdir -p out
+
+          curl -fsSL --retry 3 --retry-delay 5 -A "$UA" "$SUB_URL" -o out/sub.yaml
+          curl -fsSL --retry 3 --retry-delay 5 -A "sing-box/1.10.0" "$SUB_URL" -o out/sub.json || true
+
+          # 校验：机场拒绝时返回的是 127.0.0.1:1 占位节点
+          if grep -qE "当前客户端太旧|127\.0\.0\.1[: ,]+port: 1|127\.0\.0\.1:1" out/sub.yaml; then
+            echo "::error::拿到占位节点，UA 被机场拒绝，检查 SUB_URL 是否失效"
+            exit 1
+          fi
+
+          nodes=$(grep -cE "^\s+- \{" out/sub.yaml || true)
+          echo "节点行数: $nodes"
+          [ "$nodes" -ge 5 ] || { echo "::error::节点数量异常"; exit 1; }
+
+          # 顺手把账户状态写成 README
+          {
+            echo "最后更新: $(date -u '+%Y-%m-%d %H:%M UTC')"
+            echo
+            echo '```'
+            curl -sSI -A "$UA" "$SUB_URL" | grep -i "subscription-userinfo" || true
+            echo '```'
+          } > out/INFO.md
+
+      - name: 提交
+        run: |
+          git config user.name  "sub-bot"
+          git config user.email "sub-bot@users.noreply.github.com"
+          git add -A out
+          if git diff --staged --quiet; then
+            echo "无变化"
+          else
+            git commit -m "sub: $(date -u +%F_%H%M)"
+            git push
+          fi
