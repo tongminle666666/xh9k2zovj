@@ -1,0 +1,298 @@
+mixed-port: 7890
+allow-lan: true
+bind-address: '*'
+mode: rule
+log-level: info
+external-controller: '127.0.0.1:9090'
+unified-delay: true
+tcp-concurrent: true
+dns:
+    enable: true
+    ipv6: false
+    default-nameserver: [223.5.5.5, 119.29.29.29]
+    enhanced-mode: fake-ip
+    fake-ip-range: 198.18.0.1/16
+    use-hosts: true
+    nameserver-policy: { +.google.com: 'https://dns.cloudflare.com/dns-query', +.googleapis.com: 'https://dns.cloudflare.com/dns-query', +.googleapis.cn: 'https://dns.cloudflare.com/dns-query', +.googlevideo.com: 'https://dns.cloudflare.com/dns-query', +.gstatic.com: 'https://dns.cloudflare.com/dns-query', +.youtube.com: 'https://dns.cloudflare.com/dns-query', +.youtu.be: 'https://dns.cloudflare.com/dns-query', +.facebook.com: 'https://dns.cloudflare.com/dns-query', +.twitter.com: 'https://dns.cloudflare.com/dns-query', +.x.com: 'https://dns.cloudflare.com/dns-query', +.github.com: 'https://dns.cloudflare.com/dns-query', +.githubusercontent.com: 'https://dns.cloudflare.com/dns-query', +.openai.com: 'https://dns.cloudflare.com/dns-query', +.chatgpt.com: 'https://dns.cloudflare.com/dns-query', +.anthropic.com: 'https://dns.cloudflare.com/dns-query' }
+    nameserver: ['https://doh.pub/dns-query', 'https://dns.alidns.com/dns-query', 'tls://dot.pub:853', 'tls://dns.alidns.com:853']
+    fake-ip-filter: ['*.lan', '*.local', '*.localhost', '*.test', localhost.ptlogin2.qq.com, '+.stun.*.*', '+.stun.*.*.*', '+.stun.*.*.*.*', lens.l.google.com, '*.srv.nintendo.net', +.stun.playstation.net, 'xbox.*.*.microsoft.com', '*.*.xboxlive.com', +.msftncsi.com, +.msftconnecttest.com]
+proxies:
+    - { name: '剩余流量：19.88 GB', type: anytls, server: old1.myzxdy.top, port: 40200, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: '距离下次重置剩余：6 天', type: anytls, server: old1.myzxdy.top, port: 40200, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 套餐到期：2027-03-31, type: anytls, server: old1.myzxdy.top, port: 40200, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: '永久官网:666.boostqz.com', type: anytls, server: old1.myzxdy.top, port: 40200, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 香港1, type: anytls, server: old1.myzxdy.top, port: 40201, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 香港2, type: anytls, server: old1.myzxdy.top, port: 40202, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 香港3, type: anytls, server: old1.myzxdy.top, port: 40203, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 香港4, type: anytls, server: old1.myzxdy.top, port: 40204, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 香港5, type: anytls, server: old1.myzxdy.top, port: 40205, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 香港6, type: anytls, server: old1.myzxdy.top, port: 40206, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 香港7, type: anytls, server: old1.myzxdy.top, port: 40207, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 香港8, type: anytls, server: old1.myzxdy.top, port: 40208, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 日本1, type: anytls, server: old2.myzxdy.top, port: 40231, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 日本2, type: anytls, server: old2.myzxdy.top, port: 40232, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 日本3, type: anytls, server: old2.myzxdy.top, port: 40233, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 日本4, type: anytls, server: old2.myzxdy.top, port: 40234, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 日本5, type: anytls, server: old2.myzxdy.top, port: 40235, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 日本6, type: anytls, server: old2.myzxdy.top, port: 40236, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 日本7, type: anytls, server: old2.myzxdy.top, port: 40237, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 日本8, type: anytls, server: old2.myzxdy.top, port: 40238, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 台湾1, type: anytls, server: old1.myzxdy.top, port: 40221, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 台湾2, type: anytls, server: old1.myzxdy.top, port: 40222, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 台湾3, type: anytls, server: old1.myzxdy.top, port: 40223, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 台湾4, type: anytls, server: old1.myzxdy.top, port: 40224, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 新加坡1, type: anytls, server: old1.myzxdy.top, port: 40211, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 新加坡2, type: anytls, server: old1.myzxdy.top, port: 40212, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 新加坡3, type: anytls, server: old1.myzxdy.top, port: 40213, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 新加坡4, type: anytls, server: old1.myzxdy.top, port: 40214, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 新加坡5, type: anytls, server: old1.myzxdy.top, port: 40215, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 新加坡6, type: anytls, server: old1.myzxdy.top, port: 40216, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 新加坡7, type: anytls, server: old1.myzxdy.top, port: 40217, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 新加坡8, type: anytls, server: old1.myzxdy.top, port: 40218, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 美国1, type: anytls, server: old2.myzxdy.top, port: 40241, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 美国2, type: anytls, server: old2.myzxdy.top, port: 40242, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 美国3, type: anytls, server: old2.myzxdy.top, port: 40243, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 美国4, type: anytls, server: old2.myzxdy.top, port: 40244, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 香港9, type: anytls, server: old1.myzxdy.top, port: 40209, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 香港10, type: anytls, server: old1.myzxdy.top, port: 40210, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 香港11, type: anytls, server: old1.myzxdy.top, port: 40301, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 香港12, type: anytls, server: old1.myzxdy.top, port: 40302, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 英国-3倍率, type: anytls, server: old1.myzxdy.top, port: 40251, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 马来西亚-3倍率, type: anytls, server: old1.myzxdy.top, port: 40252, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 土耳其-5倍率, type: anytls, server: old1.myzxdy.top, port: 40253, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 阿根廷-5倍率, type: anytls, server: old2.myzxdy.top, port: 40254, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+    - { name: 澳洲-3倍率, type: anytls, server: old2.myzxdy.top, port: 40255, password: 69c69a9a-e242-474f-9cae-0456edb3451d, udp: true, sni: www.bing.com, skip-cert-verify: true }
+proxy-groups:
+    - { name: BoostNet, type: select, proxies: [自动选择, 故障转移, DIRECT, '剩余流量：19.88 GB', '距离下次重置剩余：6 天', 套餐到期：2027-03-31, '永久官网:666.boostqz.com', 香港1, 香港2, 香港3, 香港4, 香港5, 香港6, 香港7, 香港8, 日本1, 日本2, 日本3, 日本4, 日本5, 日本6, 日本7, 日本8, 台湾1, 台湾2, 台湾3, 台湾4, 新加坡1, 新加坡2, 新加坡3, 新加坡4, 新加坡5, 新加坡6, 新加坡7, 新加坡8, 美国1, 美国2, 美国3, 美国4, 香港9, 香港10, 香港11, 香港12, 英国-3倍率, 马来西亚-3倍率, 土耳其-5倍率, 阿根廷-5倍率, 澳洲-3倍率] }
+    - { name: 自动选择, type: url-test, proxies: ['剩余流量：19.88 GB', '距离下次重置剩余：6 天', 套餐到期：2027-03-31, '永久官网:666.boostqz.com', 香港1, 香港2, 香港3, 香港4, 香港5, 香港6, 香港7, 香港8, 日本1, 日本2, 日本3, 日本4, 日本5, 日本6, 日本7, 日本8, 台湾1, 台湾2, 台湾3, 台湾4, 新加坡1, 新加坡2, 新加坡3, 新加坡4, 新加坡5, 新加坡6, 新加坡7, 新加坡8, 美国1, 美国2, 美国3, 美国4, 香港9, 香港10, 香港11, 香港12, 英国-3倍率, 马来西亚-3倍率, 土耳其-5倍率, 阿根廷-5倍率, 澳洲-3倍率], url: 'http://www.gstatic.com/generate_204', interval: 300, tolerance: 50 }
+    - { name: 故障转移, type: fallback, proxies: ['剩余流量：19.88 GB', '距离下次重置剩余：6 天', 套餐到期：2027-03-31, '永久官网:666.boostqz.com', 香港1, 香港2, 香港3, 香港4, 香港5, 香港6, 香港7, 香港8, 日本1, 日本2, 日本3, 日本4, 日本5, 日本6, 日本7, 日本8, 台湾1, 台湾2, 台湾3, 台湾4, 新加坡1, 新加坡2, 新加坡3, 新加坡4, 新加坡5, 新加坡6, 新加坡7, 新加坡8, 美国1, 美国2, 美国3, 美国4, 香港9, 香港10, 香港11, 香港12, 英国-3倍率, 马来西亚-3倍率, 土耳其-5倍率, 阿根廷-5倍率, 澳洲-3倍率], url: 'http://www.gstatic.com/generate_204', interval: 300 }
+rules:
+    - 'DOMAIN,sub.boost1.shop,DIRECT'
+    - 'DOMAIN-SUFFIX,services.googleapis.cn,BoostNet'
+    - 'DOMAIN-SUFFIX,xn--ngstr-lra8j.com,BoostNet'
+    - 'DOMAIN-SUFFIX,yun.youthidc.com,BoostNet'
+    - 'DOMAIN-SUFFIX,zheshe.cc,BoostNet'
+    - 'DOMAIN-SUFFIX,larkidc.com,BoostNet'
+    - 'DOMAIN-SUFFIX,halocloudnet.com,BoostNet'
+    - 'DOMAIN-SUFFIX,pototapay.com,BoostNet'
+    - 'DOMAIN-SUFFIX,lhguomy.xyz,BoostNet'
+    - 'DOMAIN-SUFFIX,tich1.top,BoostNet'
+    - 'DOMAIN-SUFFIX,steamcontent.com,DIRECT'
+    - 'DOMAIN,client-download.steampowered.com,DIRECT'
+    - 'DOMAIN,content-origin.steampowered.com,DIRECT'
+    - 'DOMAIN-SUFFIX,cs.steampowered.com,DIRECT'
+    - 'DOMAIN-SUFFIX,hsar.steampowered.com.edgesuite.net,DIRECT'
+    - 'DOMAIN,steamcdn-a.akamaihd.net,DIRECT'
+    - 'DOMAIN,steampipe.akamaized.net,DIRECT'
+    - 'DOMAIN,steampipe-kr.akamaized.net,DIRECT'
+    - 'DOMAIN,steampipe-partner.akamaized.net,DIRECT'
+    - 'DOMAIN,f3b7q2p3.ssl.hwcdn.net,DIRECT'
+    - 'DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net,DIRECT'
+    - 'DOMAIN,steam.apac.qtlglb.com,DIRECT'
+    - 'DOMAIN,steam.naeu.qtlglb.com,DIRECT'
+    - 'DOMAIN,steam.eca.qtlglb.com,DIRECT'
+    - 'DOMAIN,steam.ru.qtlglb.com,DIRECT'
+    - 'DOMAIN,edge.steam-dns.top.comcast.net,DIRECT'
+    - 'DOMAIN,edge.steam-dns-2.top.comcast.net,DIRECT'
+    - 'DOMAIN,st.dl.bscstorage.net,DIRECT'
+    - 'DOMAIN,st.dl.eccdnx.com,DIRECT'
+    - 'DOMAIN,st.dl.pinyuncloud.com,DIRECT'
+    - 'DOMAIN,dl.steam.clngaa.com,DIRECT'
+    - 'DOMAIN,dl.steam.ksyna.com,DIRECT'
+    - 'DOMAIN,xz.pphimalayanrt.com,DIRECT'
+    - 'DOMAIN,steampowered.com.8686c.com,DIRECT'
+    - 'DOMAIN,steamstatic.com.8686c.com,DIRECT'
+    - 'DOMAIN,cdn.mileweb.cs.steampowered.com.8686c.com,DIRECT'
+    - 'DOMAIN-SUFFIX,wmsjsteam.com,DIRECT'
+    - 'DOMAIN-SUFFIX,steamchina.com,DIRECT'
+    - 'DOMAIN-SUFFIX,csgo.wmsj.cn,DIRECT'
+    - 'DOMAIN-SUFFIX,dota2.wmsj.cn,DIRECT'
+    - 'DOMAIN-SUFFIX,steamcontent.tnkjmec.com,DIRECT'
+    - 'DOMAIN-SUFFIX,steamcommunity-a.akamaihd.net,BoostNet'
+    - 'DOMAIN-KEYWORD,admarvel,REJECT'
+    - 'DOMAIN-KEYWORD,admaster,REJECT'
+    - 'DOMAIN-KEYWORD,adsage,REJECT'
+    - 'DOMAIN-KEYWORD,adsmogo,REJECT'
+    - 'DOMAIN-KEYWORD,adsrvmedia,REJECT'
+    - 'DOMAIN-KEYWORD,adwords,REJECT'
+    - 'DOMAIN-KEYWORD,adservice,REJECT'
+    - 'DOMAIN-KEYWORD,domob,REJECT'
+    - 'DOMAIN-KEYWORD,duomeng,REJECT'
+    - 'DOMAIN-KEYWORD,dwtrack,REJECT'
+    - 'DOMAIN-KEYWORD,guanggao,REJECT'
+    - 'DOMAIN-KEYWORD,lianmeng,REJECT'
+    - 'DOMAIN-KEYWORD,omgmta,REJECT'
+    - 'DOMAIN-KEYWORD,openx,REJECT'
+    - 'DOMAIN-KEYWORD,partnerad,REJECT'
+    - 'DOMAIN-KEYWORD,supersonicads,REJECT'
+    - 'DOMAIN-KEYWORD,umeng,REJECT'
+    - 'DOMAIN-KEYWORD,zjtoolbar,REJECT'
+    - 'DOMAIN-SUFFIX,appsflyer.com,REJECT'
+    - 'DOMAIN-SUFFIX,doubleclick.net,REJECT'
+    - 'DOMAIN-SUFFIX,mmstat.com,REJECT'
+    - 'DOMAIN-SUFFIX,local,DIRECT'
+    - 'DOMAIN-SUFFIX,localhost,DIRECT'
+    - 'IP-CIDR,10.0.0.0/8,DIRECT,no-resolve'
+    - 'IP-CIDR,17.0.0.0/8,DIRECT,no-resolve'
+    - 'IP-CIDR,100.64.0.0/10,DIRECT,no-resolve'
+    - 'IP-CIDR,127.0.0.0/8,DIRECT,no-resolve'
+    - 'IP-CIDR,172.16.0.0/12,DIRECT,no-resolve'
+    - 'IP-CIDR,192.168.0.0/16,DIRECT,no-resolve'
+    - 'IP-CIDR,198.18.0.0/16,DIRECT,no-resolve'
+    - 'IP-CIDR,224.0.0.0/4,DIRECT,no-resolve'
+    - 'IP-CIDR6,::1/128,DIRECT,no-resolve'
+    - 'IP-CIDR6,fc00::/7,DIRECT,no-resolve'
+    - 'IP-CIDR6,fe80::/10,DIRECT,no-resolve'
+    - 'DOMAIN-SUFFIX,apps.apple.com,DIRECT'
+    - 'DOMAIN-SUFFIX,itunes.apple.com,DIRECT'
+    - 'DOMAIN-SUFFIX,blobstore.apple.com,DIRECT'
+    - 'DOMAIN,safebrowsing.urlsec.qq.com,DIRECT'
+    - 'DOMAIN-SUFFIX,apple.com,DIRECT'
+    - 'DOMAIN-SUFFIX,apple-cloudkit.com,DIRECT'
+    - 'DOMAIN-SUFFIX,icloud.com,DIRECT'
+    - 'DOMAIN-SUFFIX,icloud-content.com,DIRECT'
+    - 'DOMAIN-SUFFIX,mzstatic.com,DIRECT'
+    - 'DOMAIN-SUFFIX,aaplimg.com,DIRECT'
+    - 'DOMAIN-SUFFIX,cdn-apple.com,DIRECT'
+    - 'DOMAIN-SUFFIX,akadns.net,DIRECT'
+    - 'DOMAIN-KEYWORD,baidu,DIRECT'
+    - 'DOMAIN-KEYWORD,alibaba,DIRECT'
+    - 'DOMAIN-KEYWORD,alicdn,DIRECT'
+    - 'DOMAIN-KEYWORD,alipay,DIRECT'
+    - 'DOMAIN-KEYWORD,taobao,DIRECT'
+    - 'DOMAIN-KEYWORD,tencent,DIRECT'
+    - 'DOMAIN-KEYWORD,bilibili,DIRECT'
+    - 'DOMAIN-KEYWORD,weibo,DIRECT'
+    - 'DOMAIN-KEYWORD,douyin,DIRECT'
+    - 'DOMAIN-KEYWORD,bytedance,DIRECT'
+    - 'DOMAIN-KEYWORD,xiaomi,DIRECT'
+    - 'DOMAIN-KEYWORD,huawei,DIRECT'
+    - 'DOMAIN-KEYWORD,netease,DIRECT'
+    - 'DOMAIN-KEYWORD,meituan,DIRECT'
+    - 'DOMAIN-KEYWORD,pinduoduo,DIRECT'
+    - 'DOMAIN-KEYWORD,kuaishou,DIRECT'
+    - 'DOMAIN-KEYWORD,jingdong,DIRECT'
+    - 'DOMAIN-KEYWORD,officecdn,DIRECT'
+    - 'DOMAIN-SUFFIX,qq.com,DIRECT'
+    - 'DOMAIN-SUFFIX,weixin.com,DIRECT'
+    - 'DOMAIN-SUFFIX,wechat.com,DIRECT'
+    - 'DOMAIN-SUFFIX,gtimg.com,DIRECT'
+    - 'DOMAIN-SUFFIX,qcloud.com,DIRECT'
+    - 'DOMAIN-SUFFIX,myqcloud.com,DIRECT'
+    - 'DOMAIN-SUFFIX,qpic.cn,DIRECT'
+    - 'DOMAIN-SUFFIX,tenpay.com,DIRECT'
+    - 'DOMAIN-SUFFIX,tmall.com,DIRECT'
+    - 'DOMAIN-SUFFIX,jd.com,DIRECT'
+    - 'DOMAIN-SUFFIX,360buyimg.com,DIRECT'
+    - 'DOMAIN-SUFFIX,iqiyi.com,DIRECT'
+    - 'DOMAIN-SUFFIX,youku.com,DIRECT'
+    - 'DOMAIN-SUFFIX,ykimg.com,DIRECT'
+    - 'DOMAIN-SUFFIX,tudou.com,DIRECT'
+    - 'DOMAIN-SUFFIX,acfun.tv,DIRECT'
+    - 'DOMAIN-SUFFIX,hdslb.com,DIRECT'
+    - 'DOMAIN-SUFFIX,sohu.com,DIRECT'
+    - 'DOMAIN-SUFFIX,sogou.com,DIRECT'
+    - 'DOMAIN-SUFFIX,zhihu.com,DIRECT'
+    - 'DOMAIN-SUFFIX,zhimg.com,DIRECT'
+    - 'DOMAIN-SUFFIX,douban.com,DIRECT'
+    - 'DOMAIN-SUFFIX,doubanio.com,DIRECT'
+    - 'DOMAIN-SUFFIX,163.com,DIRECT'
+    - 'DOMAIN-SUFFIX,126.com,DIRECT'
+    - 'DOMAIN-SUFFIX,126.net,DIRECT'
+    - 'DOMAIN-SUFFIX,127.net,DIRECT'
+    - 'DOMAIN-SUFFIX,yeah.net,DIRECT'
+    - 'DOMAIN-SUFFIX,sina.com,DIRECT'
+    - 'DOMAIN-SUFFIX,sinaimg.cn,DIRECT'
+    - 'DOMAIN-SUFFIX,ximalaya.com,DIRECT'
+    - 'DOMAIN-SUFFIX,xmcdn.com,DIRECT'
+    - 'DOMAIN-SUFFIX,csdn.net,DIRECT'
+    - 'DOMAIN-SUFFIX,gitee.com,DIRECT'
+    - 'DOMAIN-SUFFIX,jianshu.com,DIRECT'
+    - 'DOMAIN-SUFFIX,cnblogs.com,DIRECT'
+    - 'DOMAIN-SUFFIX,oschina.net,DIRECT'
+    - 'DOMAIN-SUFFIX,ele.me,DIRECT'
+    - 'DOMAIN-SUFFIX,ctrip.com,DIRECT'
+    - 'DOMAIN-SUFFIX,suning.com,DIRECT'
+    - 'DOMAIN-SUFFIX,dianping.com,DIRECT'
+    - 'DOMAIN-SUFFIX,amap.com,DIRECT'
+    - 'DOMAIN-SUFFIX,autonavi.com,DIRECT'
+    - 'DOMAIN-SUFFIX,mi.com,DIRECT'
+    - 'DOMAIN-SUFFIX,miui.com,DIRECT'
+    - 'DOMAIN-SUFFIX,ifeng.com,DIRECT'
+    - 'DOMAIN-SUFFIX,youdao.com,DIRECT'
+    - 'DOMAIN-SUFFIX,iciba.com,DIRECT'
+    - 'DOMAIN-SUFFIX,xunlei.com,DIRECT'
+    - 'DOMAIN-SUFFIX,smzdm.com,DIRECT'
+    - 'DOMAIN-SUFFIX,sspai.com,DIRECT'
+    - 'DOMAIN-SUFFIX,36kr.com,DIRECT'
+    - 'DOMAIN-SUFFIX,speedtest.net,DIRECT'
+    - 'DOMAIN-SUFFIX,microsoft.com,DIRECT'
+    - 'DOMAIN-SUFFIX,microsoftonline.com,DIRECT'
+    - 'DOMAIN-SUFFIX,office.com,DIRECT'
+    - 'DOMAIN-SUFFIX,office365.com,DIRECT'
+    - 'DOMAIN-SUFFIX,windows.com,DIRECT'
+    - 'DOMAIN-SUFFIX,windowsupdate.com,DIRECT'
+    - 'DOMAIN-SUFFIX,live.com,DIRECT'
+    - 'DOMAIN-SUFFIX,msn.com,DIRECT'
+    - 'DOMAIN-SUFFIX,cn,DIRECT'
+    - 'DOMAIN-KEYWORD,-cn,DIRECT'
+    - 'DOMAIN-KEYWORD,google,BoostNet'
+    - 'DOMAIN-KEYWORD,gmail,BoostNet'
+    - 'DOMAIN-KEYWORD,youtube,BoostNet'
+    - 'DOMAIN-KEYWORD,facebook,BoostNet'
+    - 'DOMAIN-KEYWORD,twitter,BoostNet'
+    - 'DOMAIN-KEYWORD,instagram,BoostNet'
+    - 'DOMAIN-KEYWORD,whatsapp,BoostNet'
+    - 'DOMAIN-KEYWORD,telegram,BoostNet'
+    - 'DOMAIN-KEYWORD,github,BoostNet'
+    - 'DOMAIN-KEYWORD,blogspot,BoostNet'
+    - 'DOMAIN-KEYWORD,dropbox,BoostNet'
+    - 'DOMAIN-KEYWORD,wikipedia,BoostNet'
+    - 'DOMAIN-KEYWORD,pinterest,BoostNet'
+    - 'DOMAIN-KEYWORD,discord,BoostNet'
+    - 'DOMAIN-KEYWORD,openai,BoostNet'
+    - 'DOMAIN-KEYWORD,anthropic,BoostNet'
+    - 'DOMAIN-KEYWORD,netflix,BoostNet'
+    - 'DOMAIN-KEYWORD,spotify,BoostNet'
+    - 'DOMAIN-KEYWORD,amazon,BoostNet'
+    - 'DOMAIN-SUFFIX,t.co,BoostNet'
+    - 'DOMAIN-SUFFIX,x.com,BoostNet'
+    - 'DOMAIN-SUFFIX,twimg.com,BoostNet'
+    - 'DOMAIN-SUFFIX,fb.me,BoostNet'
+    - 'DOMAIN-SUFFIX,fbcdn.net,BoostNet'
+    - 'DOMAIN-SUFFIX,youtu.be,BoostNet'
+    - 'DOMAIN-SUFFIX,ytimg.com,BoostNet'
+    - 'DOMAIN-SUFFIX,gstatic.com,BoostNet'
+    - 'DOMAIN-SUFFIX,ggpht.com,BoostNet'
+    - 'DOMAIN-SUFFIX,googlevideo.com,BoostNet'
+    - 'DOMAIN-SUFFIX,v2ex.com,BoostNet'
+    - 'DOMAIN-SUFFIX,medium.com,BoostNet'
+    - 'DOMAIN-SUFFIX,reddit.com,BoostNet'
+    - 'DOMAIN-SUFFIX,redd.it,BoostNet'
+    - 'DOMAIN-SUFFIX,imgur.com,BoostNet'
+    - 'DOMAIN-SUFFIX,pixiv.net,BoostNet'
+    - 'DOMAIN-SUFFIX,nytimes.com,BoostNet'
+    - 'DOMAIN-SUFFIX,nyt.com,BoostNet'
+    - 'DOMAIN-SUFFIX,bbc.com,BoostNet'
+    - 'DOMAIN-SUFFIX,bbc.co.uk,BoostNet'
+    - 'DOMAIN-SUFFIX,steamcommunity.com,BoostNet'
+    - 'DOMAIN-SUFFIX,twitch.tv,BoostNet'
+    - 'DOMAIN-SUFFIX,vimeo.com,BoostNet'
+    - 'DOMAIN-SUFFIX,tumblr.com,BoostNet'
+    - 'DOMAIN-SUFFIX,linkedin.com,BoostNet'
+    - 'DOMAIN-SUFFIX,licdn.com,BoostNet'
+    - 'DOMAIN-SUFFIX,mega.nz,BoostNet'
+    - 'DOMAIN-SUFFIX,archive.org,BoostNet'
+    - 'DOMAIN-SUFFIX,wikimedia.org,BoostNet'
+    - 'DOMAIN-SUFFIX,soundcloud.com,BoostNet'
+    - 'IP-CIDR,91.108.4.0/22,BoostNet,no-resolve'
+    - 'IP-CIDR,91.108.8.0/21,BoostNet,no-resolve'
+    - 'IP-CIDR,91.108.12.0/22,BoostNet,no-resolve'
+    - 'IP-CIDR,91.108.16.0/22,BoostNet,no-resolve'
+    - 'IP-CIDR,91.108.56.0/22,BoostNet,no-resolve'
+    - 'IP-CIDR,149.154.160.0/20,BoostNet,no-resolve'
+    - 'IP-CIDR6,2001:67c:4e8::/48,BoostNet,no-resolve'
+    - 'IP-CIDR6,2001:b28:f23d::/48,BoostNet,no-resolve'
+    - 'IP-CIDR6,2001:b28:f23f::/48,BoostNet,no-resolve'
+    - 'GEOIP,CN,DIRECT'
+    - 'MATCH,BoostNet'
